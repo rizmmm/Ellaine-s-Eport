@@ -1,5 +1,5 @@
 
-* {
+ {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -414,5 +414,12 @@ footer span {
     footer h2 {
         font-size: 20px;
     }
+    
+    .photo-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
 }
+
 

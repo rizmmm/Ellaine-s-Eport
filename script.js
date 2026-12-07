@@ -1,33 +1,22 @@
 
-function previewPhoto(event, number) {
 
-    const file = event.target.files[0];
+document.querySelectorAll('a[href^="#"]').forEach(link => {
 
-    if (!file) {
-        return;
-    }
+    link.addEventListener("click", function(event) {
 
-    if (!file.type.startsWith("image/")) {
-        alert("Pls select a valid image file hehe");
-        event.target.value = "";
-        return;
-    }
+        const target = document.querySelector(this.getAttribute("href"));
 
-    const reader = new FileReader();
+        if (target) {
+            event.preventDefault();
 
-    reader.onload = function(e) {
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+        }
 
-        const photo = document.getElementById(`photo-${number}`);
-        const placeholder = document.getElementById(`placeholder-${number}`);
+    });
 
-       
-        photo.src = e.target.result;
-        photo.style.display = "block";
-
-     
-        placeholder.style.display = "none";
-
-    };
+});
 
     reader.readAsDataURL(file);
 

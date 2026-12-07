@@ -8,7 +8,7 @@ function previewPhoto(event, number) {
     }
 
     if (!file.type.startsWith("image/")) {
-        alert("Please select a valid image file.");
+        alert("Pls select a valid image file hehe");
         event.target.value = "";
         return;
     }
